@@ -1,0 +1,459 @@
+/* Global Styles */
+/* ************** */
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    margin-bottom: 0;
+    padding-bottom: 1rem;
+    background-color: #fafafa;
+}
+
+main>.intro:first-child {
+    margin-top: 0;
+    padding-top: 35px;
+}
+
+/* Header display info */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 .625rem;
+    font-size: .4rem;
+}
+
+.logo {
+    height: 1.5rem;
+}
+
+header>a {
+    display: flex;
+    align-items: center;
+    padding: .625rem;
+    gap: .25rem;
+    text-decoration: none;
+    color: black;
+}
+
+.navMain {
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    list-style: none;
+    margin: 0 .5rem 0 0;
+    padding: 0;
+}
+
+.navMain a {
+    text-decoration: none;
+    color: black;
+    font-size: .60rem;
+    font-weight: 700;
+    Text-transform: uppercase;
+}
+
+.navMain a:hover {
+    color: purple;
+}
+
+/* Intro and blog content display info */
+.intro {
+    margin-top: 2.188rem;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+
+}
+
+.blogContentTitle {
+    display: flex;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.introSubheading {
+    font-size: .95rem;
+}
+
+.blogContent {
+    margin-top: 50px;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+}
+
+/* Footer display info*/
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    background-color: black;
+    padding: 1.88rem 0;
+
+}
+
+footer p {
+    font-size: .75rem;
+    margin: .313rem 0 0 0;
+    padding: 0;
+}
+
+
+/* Index Styles */
+/* ************** */
+.hiddenBlogs {
+    display: none;
+}
+
+.newJourney {
+    position: relative;
+
+}
+
+.newJourney img {
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.newJourneyDate {
+    position: absolute;
+    top: 6rem;
+    left: 1.5rem;
+    color: white;
+    font-size: .65rem;
+}
+
+.newJourneyTitle {
+    position: absolute;
+    top: 6.2rem;
+    left: 1.5rem;
+    color: white;
+    font-size: 1.30rem;
+}
+
+.newJourneyTitleEnding {
+    display: block;
+}
+
+.newJourneyContent {
+    position: absolute;
+    top: 10.05rem;
+    left: 1.5rem;
+    color: white;
+    font-size: .80rem;
+}
+
+.blogList {
+    display: flex;
+    flex-direction: row;
+    padding: 1.25rem 1.25rem 0;
+    margin: 0;
+
+}
+
+.firstBlog,
+.secondBlog,
+.thirdBlog,
+.fourthBlog,
+.fifthBlog,
+.sixthBlog {
+    position: relative;
+    padding: 1.25rem;
+
+}
+
+.firstBlog a,
+.secondBlog a,
+.thirdBlog a,
+.fourthBlog a,
+.fifthBlog a,
+.sixthBlog a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.firstBlog img,
+.secondBlog img,
+.thirdBlog img,
+.fourthBlog img,
+.fifthBlog img,
+.sixthBlog img {
+    width: 100%;
+    height: 13rem;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+    object-position: center;
+    padding-bottom: .7rem;
+}
+
+.firstBlog h2,
+.secondBlog h2,
+.thirdBlog h2,
+.fourthBlog h2,
+.fifthBlog h2,
+.sixthBlog h2 {
+    margin-top: .55rem;
+    margin-bottom: 0;
+}
+
+.btnContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.loadMoreBtn {
+    border: none;
+    background: none;
+    padding: 0 0 1.25rem 0;
+    font-weight: bold;
+    text-decoration: underline;
+    color: black;
+
+
+}
+
+
+/* About Styles */
+/* ************** */
+.heroImage {
+    width: 100%;
+    height: 11rem;
+}
+
+
+/* Blog Styles */
+/* ************** */
+.avatar {
+    border-radius: 50%;
+    width: 11.375rem;
+    height: 11.375rem;
+    object-fit: cover;
+    margin-top: 0;
+    margin-bottom: .125rem;
+}
+
+#committedToLearning {
+    padding-top: 1.8rem;
+}
+
+
+/* Media Queries Global */
+/* ************** */
+@media (min-width: 768px) {
+    main {
+        background-color: #fafafa;
+        padding: 0;
+        margin-bottom: 0;
+    }
+
+    main>.intro:first-child:has(> .heroImage) {
+        margin-top: 0;
+    }
+
+    /* Header display info */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 .625rem;
+        font-size: .88rem;
+    }
+
+
+    .logo {
+        height: 2.4rem;
+    }
+
+    .navMain {
+        display: flex;
+        justify-content: flex-end;
+        gap: 2.19rem;
+        list-style: none;
+        margin: 0 1.25rem 0 0;
+        padding: 0;
+    }
+
+    .navMain a {
+        text-decoration: none;
+        color: black;
+        font-size: .88rem;
+        font-weight: 700;
+        Text-transform: uppercase;
+    }
+
+    /* Intro and blog content display info */
+    .intro> :is(time, h1, p, .blogIntro) {
+        display: block;
+        max-width: 55rem;
+        margin-inline: auto;
+    }
+
+    .introSubheading {
+        font-size: 1.5rem;
+    }
+
+    .heroImage {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .blogContent {
+        margin-top: 50px;
+        margin-left: 1.25rem;
+        margin-right: 1.25rem;
+    }
+
+    .blogContentTitle {
+        margin-top: 4.25rem;
+        font-size: 1.5rem;
+    }
+
+    .firstBlog img,
+    .secondBlog img,
+    .thirdBlog img {
+        height: 15rem;
+        width: 20rem;
+
+    }
+
+    .blogContent div {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0rem;
+
+
+    }
+
+}
+
+
+/* Media Queries for Index Page */
+/* ************** */
+@media (min-width: 768px) {
+
+    .blogLists {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin: 1.25rem 1.25rem 0;
+
+    }
+
+    .blogList>a {
+        margin: 0;
+    }
+
+    .newJourney img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .newJourneyDate {
+        position: absolute;
+        top: 14rem;
+        left: 3rem;
+        color: white;
+    }
+
+    .newJourneyTitle {
+        position: absolute;
+        top: 14.5rem;
+        left: 3rem;
+        color: white;
+    }
+
+    .newJourneyTitleEnding {
+        display: inline;
+    }
+
+    .newJourneyContent {
+        position: absolute;
+        top: 16.9rem;
+        left: 3rem;
+        color: white;
+    }
+
+
+    .firstBlog,
+    .secondBlog,
+    .thirdBlog,
+    .fourthBlog,
+    .fifthBlog,
+    .sixthBlog {
+        position: relative;
+        padding: 1.25rem;
+
+    }
+
+    .firstBlog img,
+    .secondBlog img,
+    .thirdBlog img,
+    .fourthBlog img,
+    .fifthBlog img,
+    .sixthBlog img {
+        width: 100%;
+        height: 20rem;
+        object-fit: cover;
+        aspect-ratio: 16/9;
+        object-position: center;
+        padding-bottom: .7rem;
+    }
+
+    .btnContainer {
+        grid-column: 1 / -1;
+
+    }
+
+    .loadMoreBtn {
+        padding: 0 0 2.5rem 0;
+
+    }
+}
+
+
+/* Media Queries for Blog Page */
+/* ************** */
+@media (min-width: 768px) {
+
+
+    .intro>time {
+        padding-top: 3.25rem;
+    }
+
+}
+
+
+/* Media Queries for About Page */
+/* ************** */
+@media (min-width: 768px) {
+    #about {
+        padding-top: 3.25rem;
+        margin-left: 2.25rem;
+        margin-right: 2.25rem;
+        display: flex;
+        gap: 2rem;
+    }
+
+    .heroImage {
+        width: 100%;
+        height: auto;
+    }
+
+    #about+.intro {
+        margin-top: 2.5rem;
+    }
+
+    #about+.intro>#committedToLearning {
+        padding-top: 0;
+    }
+
+}
